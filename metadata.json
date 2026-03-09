@@ -1,0 +1,5 @@
+{
+  "name": "EduAssess - Sistem Penilaian Siswa Terpadu",
+  "description": "Sistem manajemen evaluasi pembelajaran untuk guru SD/SMP dengan fitur monitoring dashboard, manajemen tahun ajaran, KKM, dan rapor digital.",
+  "requestFramePermissions": []
+}
